@@ -18,7 +18,7 @@ individual_left_ear_canals/
     # excluding 22 and 35
 
 complete_grid/
-    56_ear_canal_8x7_grid.stl
+    56_ear_canal_8x7_grid.zip
 ```
 
 Only the **left ear canal** from each source geometry (https://doi.org/10.5281/zenodo.16949997) was used. Models **#22 and #35** were excluded because the extracted meshes contained openings that prevented reliable generation of closed printable models.
